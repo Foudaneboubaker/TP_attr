@@ -1,0 +1,22 @@
+[title]{
+    color: blue;
+}
+[title="text"]{
+    border: 2px solid blue;
+}
+[class*="card"]{
+    border: 2px solid blue;
+}
+[lang|="fr"]{
+    color: green;
+}
+[href^="https"]{
+    color: red;
+    border: 1px solid;
+}
+[src$=".jpg"]{
+    border-radius: 15px;
+}
+[title~="important"]{
+    font-weight: bold;
+}
